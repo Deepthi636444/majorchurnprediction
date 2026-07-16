@@ -1,0 +1,60 @@
+{
+  "accuracy": 0.9427578790636115,
+  "precision": 0.9399254047865806,
+  "recall": 0.9427578790636115,
+  "f1": 0.9407935036629544,
+  "roc_auc": 0.9429367280113174,
+  "metric_average": "weighted",
+  "churn_class_precision": 0.7812773403324584,
+  "churn_class_recall": 0.6689138576779026,
+  "churn_class_f1": 0.7207425343018563,
+  "classification_report": {
+    "0": {
+      "precision": 0.9596199524940617,
+      "recall": 0.9767528361539892,
+      "f1-score": 0.968110599078341,
+      "support": 10754.0
+    },
+    "1": {
+      "precision": 0.7812773403324584,
+      "recall": 0.6689138576779026,
+      "f1-score": 0.7207425343018563,
+      "support": 1335.0
+    },
+    "accuracy": 0.9427578790636115,
+    "macro avg": {
+      "precision": 0.8704486464132601,
+      "recall": 0.8228333469159459,
+      "f1-score": 0.8444265666900986,
+      "support": 12089.0
+    },
+    "weighted avg": {
+      "precision": 0.9399254047865806,
+      "recall": 0.9427578790636115,
+      "f1-score": 0.9407935036629544,
+      "support": 12089.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      10504,
+      250
+    ],
+    [
+      442,
+      893
+    ]
+  ],
+  "dataset_file": "C:\\Users\\NISHANTH N\\Downloads\\Churn Prediction\\Churn Prediction\\data\\raw\\CDR-Call-Details.csv",
+  "target_column": "Churn",
+  "model_type": "stacked_ann_random_forest_hist_gb",
+  "ann_backend": "tensorflow_keras_ann",
+  "ann_only_accuracy": 0.9020597237157747,
+  "stack_meta_learner_weights": {
+    "ann": 0.5538922649699156,
+    "hist_gb": 4.9954558925032995,
+    "random_forest": 5.272420567795031
+  },
+  "minimum_required_accuracy": 0.9,
+  "decision_threshold": 0.325
+}
